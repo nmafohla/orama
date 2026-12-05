@@ -486,3 +486,13 @@ function initIntersectionObserverFallback() {
     });
   }
 }
+
+// Hakili Chat Widget (Orama Media)
+(function () {
+  if (document.querySelector('script[data-bot="orama"][src*="widget.js"]')) return;
+  var s = document.createElement('script');
+  s.src = 'https://chat.hakili.online/widget.js';
+  s.setAttribute('data-bot', 'orama');
+  s.defer = true;
+  document.body.appendChild(s);
+})();
